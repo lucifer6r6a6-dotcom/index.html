@@ -2,14 +2,36 @@
 <html>
 <head>
     <title>For You</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: black;
+            color: red;
+            font-size: 2em;
+            font-family: sans-serif;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .love {
+            margin: 0.2em;
+        }
+    </style>
 </head>
-<body style="background:black; color:red; text-align:center;">
-    <h1>
-        I LOVE YOU<br>
-        I LOVE YOU<br>
-        I LOVE YOU<br>
-        I LOVE YOU<br>
-        I LOVE YOU<br>
-    </h1>
+<body>
+    <script>
+        const body = document.body;
+        const text = "I LOVE YOU";
+        const total = 500; // تعداد I LOVE YOU ها
+        for(let i = 0; i < total; i++) {
+            const span = document.createElement("span");
+            span.className = "love";
+            span.textContent = text;
+            body.appendChild(span);
+        }
+    </script>
 </body>
 </html>
